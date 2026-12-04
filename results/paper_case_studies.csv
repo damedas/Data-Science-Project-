@@ -1,0 +1,5 @@
+case,title,year,has abstract,true,predicted,confidence,top words for prediction
+"correct, high confidence",Force and Acceleration Sensor Fusion for Compliant Robot Motion Control,2005,True,ICRA,ICRA,1.0,"robot (1.81), force (1.54), control (1.17), sensor (0.83), fusion (0.57), robotic (0.55)"
+"correct, high confidence","Relating retrievability, performance and length",2013,True,SIGIR,SIGIR,1.0,"retrieval (4.09), document (1.44), ir (1.19), trec (0.46), documents (0.30), collections (0.27)"
+"wrong, same field",Learning with discrete multi-valued neurons,1990,True,ICML,NeurIPS,0.97,"neural (1.53), learning (0.95), perceptron (0.69), networks (0.59), neurons (0.59), analog (0.58)"
+"wrong, different field",Multipath QoS routing of supporting DiffServ in mobile ad hoc networks,2005,True,ICSE,INFOCOM,1.0,"routing (1.41), traffic (0.75), qos (0.72), delay (0.67), networks (0.64), packet (0.38)"

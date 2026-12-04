@@ -1,0 +1,3 @@
+case,author,papers,venue distribution,label,predicted,confidence,top words
+correct,Feng-Yih Hsu,5,ICRA: 5,ICRA,ICRA,1.0,"robot, control, force, manipulators, position, manipulator"
+wrong,Yücel Saygin,8,"VLDB: 3, KDD: 3, SIGMOD: 2",VLDB,KDD,0.84,"mining, data, privacy, discovery, classification, kdd"

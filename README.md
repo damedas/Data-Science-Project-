@@ -36,7 +36,7 @@ Run each notebook from top to bottom. All random steps use `random_state=42`, so
 | `01_preprocessing.ipynb` | Denzel | Data quality checks (missing values, duplicates), cleaning, text cleaning, selects 15 venues, saves `intermediate/classification_papers.json` | ~1 min |
 | `02_venue_classification.ipynb` | Denzel | Classifies papers and authors into the 15 venues with TF-IDF features and 5 models; cross-validation, test results, confusion matrices, predictive keywords, case studies | ~25 min |
 | `03_preprocessing_all_venues.ipynb` | William | Same cleaning as 01, but keeps all venues with at least 1,000 papers. Saves a summary table (citations, authors, references), a sample of 500 papers per venue, and a sample of authors with their papers | a few minutes (reads the raw files three times) |
-| `04_eda.ipynb` | William | Data quality by decade, papers per venue and year, common words per venue, TF-IDF terms per venue, terms and citations over time, authors per venue and whether keyword bias comes from a few authors | a few minutes |
+| `04_eda.ipynb` | William,Angel | Data quality by decade, papers per venue and year, common words per venue, TF-IDF terms per venue, terms and citations over time, authors per venue and whether keyword bias comes from a few authors | a few minutes |
 | `05_clustering.ipynb` | William | Average TF-IDF features for venues and authors, SVD, scaling comparison (none, z-score, min-max), K-Means with silhouette, hierarchical clustering, cluster interpretation, author venue fractions | a few minutes |
 
 `02_venue_classification.ipynb` needs the output of `01_preprocessing.ipynb`, so run 01 first. Most of the run time in 02 is the Decision Tree and Random Forest

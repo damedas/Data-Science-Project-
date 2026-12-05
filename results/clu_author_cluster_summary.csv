@@ -1,0 +1,19 @@
+cluster,authors,top words,main venues (share of papers),mean fraction in main venue,median year (mean over authors)
+0,537,"performance, parallel, data, memory, applications, systems, time, computing",ieee international... (0.05); international parallel... (0.04); parallel computing (0.03),0.25,2007.7
+1,525,"channel, interference, mimo, performance, channels, scheme, proposed, power",vehicular technology... (0.09); international conference... (0.08); global communications... (0.07),0.27,2009.9
+2,861,"algorithm, problem, time, logic, set, codes, number, linear",lecture notes in computer... (0.04); theoretical computer science (0.04); ieee transactions on... (0.02),0.32,2003.8
+3,1635,"data, based, method, model, algorithm, using, proposed, learning",neuroimage (0.04); international conference... (0.03); international symposium... (0.02),0.3,2009.6
+4,849,"network, networks, wireless, traffic, routing, mobile, based, protocol",global communications... (0.06); international conference... (0.05); international conference... (0.03),0.22,2009.9
+5,188,"speech, speaker, recognition, based, using, acoustic, language, hmm",conference of the... (0.40); international conference... (0.21); ieee transactions on... (0.04),0.46,2007.1
+6,180,"protein, gene, data, proteins, database, http, genome, genes",nucleic acids research (0.23); bioinformatics (0.20); bmc bioinformatics (0.14),0.44,2009.2
+7,341,"robot, control, robots, motion, human, based, robotic, planning",international conference... (0.21); intelligent robots and... (0.19); robotics and biomimetics (0.04),0.36,2008.0
+8,292,"control, systems, controller, stability, time, nonlinear, linear, model",conference on decision... (0.17); automatica (0.08); ieee transactions on... (0.07),0.32,2010.8
+9,495,"power, voltage, cmos, design, circuit, low, chip, circuits",international symposium... (0.10); ieee transactions on... (0.05); microelectronics reliability (0.04),0.39,2008.9
+10,136,"graphs, graph, vertices, vertex, number, edge, connected, set",discrete mathematics (0.18); discrete applied mathematics (0.09); journal of combinatorial... (0.06),0.31,2007.2
+11,1054,"image, images, method, based, video, using, segmentation, proposed",international conference... (0.08); computer vision and... (0.04); international conference... (0.03),0.28,2009.1
+12,109,"fuzzy, based, control, systems, method, model, proposed, sets",ieee international... (0.08); fuzzy sets and systems (0.07); soft computing (0.07),0.29,2009.0
+13,1250,"software, systems, information, based, design, model, data, process",human factors in... (0.05); hawaii international... (0.04); lecture notes in computer... (0.03),0.36,2008.1
+14,701,"data, query, web, information, based, semantic, search, queries",meeting of the... (0.03); lecture notes in computer... (0.03); international conference... (0.03),0.27,2008.5
+15,473,"problem, algorithm, problems, optimization, search, algorithms, time, scheduling",european journal of... (0.07); computers & operations... (0.04); congress on evolutionary... (0.04),0.32,2008.5
+16,188,"equations, method, numerical, equation, methods, order, problems, boundary",applied mathematics and... (0.13); journal of computational... (0.10); siam journal on numerical... (0.06),0.39,2010.0
+17,186,"sar, radar, data, soil, satellite, band, land, surface",international geoscience... (0.50); ieee transactions on... (0.20); remote sensing (0.09),0.59,2010.9

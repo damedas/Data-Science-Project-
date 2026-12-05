@@ -1,0 +1,638 @@
+venue,cluster,papers (all),median year,silhouette
+a quarterly journal of operations research,10,1165,2010.0,0.1764294968746075
+acm computing surveys,21,1339,1999.0,0.06188837521531959
+acm conference on hypertext,3,1155,2005.0,0.06453126340363666
+acm multimedia,13,4370,2009.0,0.3423256066922775
+acm sigsoft software engineering notes,15,1806,2006.0,0.4881075024758461
+acm special interest group on data communication,5,2673,2008.0,0.3525750892275248
+acm symposium on applied computing,21,5772,2008.0,0.06508720476520397
+acm symposium on parallel algorithms and architectures,23,1031,2004.0,0.16882497436293123
+acm transactions on mathematical software,6,1299,1995.0,0.1141555797024212
+acm/ieee joint conference on digital libraries,3,1353,2008.0,0.05611321111198628
+acta informatica,9,1186,1991.0,0.29167546170587016
+ad hoc networks,5,2012,2012.0,0.3475628636591883
+adaptive agents and multi agents systems,21,1551,2011.0,-0.02843395560687254
+adaptive agents and multi-agents systems,21,3284,2006.0,-0.008586347735110236
+advanced information networking and applications,5,4477,2010.0,0.37951701183171044
+advanced robotics,7,1918,2009.0,0.6474564357972472
+advanced video and signal based surveillance,16,1048,2009.0,0.09456276628450017
+advances in computing and communications,14,6173,2014.0,0.33767219310178925
+advances in engineering software,21,1299,2012.0,-0.061618027099565056
+advances in geographic information systems,3,1172,2011.0,0.09063089964982665
+advances in multimedia,13,1143,2008.0,0.5040020952410695
+advances in social networks analysis and mining,2,1296,2013.0,0.008611375739739526
+ai & society,2,1010,2007.0,0.042288103584909136
+algorithmica,11,1739,2006.0,0.30436358436502214
+ambient intelligence,21,2349,2013.0,0.06624764061708356
+american control conference,14,1317,2013.0,0.5829571965586624
+annales des télécommunications,21,1337,2007.0,-0.06523072008087069
+annals of mathematics and artificial intelligence,9,1073,2003.0,0.09679598520017879
+annals of operations research,10,2866,2011.0,0.3461099883452641
+annals of pure and applied logic,9,1468,2004.0,0.3093891718877528
+annual computer security applications conference,21,1227,2005.0,0.014574263223676841
+"applicable algebra in engineering, communication and computing",9,1039,2000.0,0.12220730823037577
+applied intelligence,19,1266,2011.0,0.35862511394092567
+applied mathematics and computation,6,13060,2009.0,0.4444982171034389
+applied mathematics letters,6,2606,2010.0,0.3375183770265239
+archive for mathematical logic,9,1026,2005.0,0.28506508403633124
+ars combinatoria,11,1403,2008.0,0.3341449056772742
+artificial intelligence,9,2173,2001.0,-0.04488764685704599
+artificial intelligence in education,20,1215,2009.0,0.5279044742536171
+artificial intelligence in medicine,19,1172,2005.0,0.18215003842009259
+asia and south pacific design automation conference,0,3017,2007.0,0.3987584450179888
+asia pacific conference on circuits and systems,22,1949,2008.0,0.2856213938408629
+asia-pacific software engineering conference,15,1248,2008.0,0.5212969343497396
+asia-pacific web conference,3,1016,2012.0,0.12880938307920198
+asian conference on computer vision,16,1820,2012.0,0.4047022068828671
+asian conference on intelligent information and database systems,19,1081,2013.0,0.1797087941282791
+asian test symposium,17,1251,2005.0,0.753443297402994
+australian joint conference on artificial intelligence,19,1127,2005.0,0.35036342147087984
+automated software engineering,15,1922,2008.0,0.5253082017410742
+automatica,14,7193,2005.0,0.5934672666123445
+behaviour & information technology,2,1159,2011.0,0.1478425901537461
+bioinformatics,18,10072,2008.0,0.3785336516844323
+bioinformatics and bioengineering,18,1462,2010.0,0.0919421447449307
+bioinformatics and biomedicine,18,2159,2013.0,0.24161349223451065
+biological cybernetics,19,1828,2002.0,0.10720770495205503
+biomedical engineering and informatics,8,2307,2011.0,-0.07855032183002061
+biosystems,18,1056,2011.0,0.07455676411377737
+bmc bioinformatics,18,7907,2010.0,0.3753453261267787
+bmc medical informatics and decision making,2,1220,2012.0,0.12502880593751367
+bmc systems biology,18,1717,2011.0,0.34725343692124133
+british journal of educational technology,20,2070,2009.0,0.5615495250579231
+british machine vision conference,16,2499,2006.0,0.4081667138390233
+business information systems,2,1079,2012.0,0.034413840409505674
+business process management,21,1303,2011.0,0.024504668290825347
+canadian conference on computational geometry,11,1099,2005.0,0.06298716892903855
+canadian conference on electrical and computer engineering,21,2417,2011.0,-0.04860802380932291
+circuits systems and signal processing,14,1314,2014.0,0.14783101768088627
+cluster computing,23,1068,2014.0,0.2999238596861156
+cluster computing and the grid,23,1260,2007.0,0.3731625754575518
+cognitive science,21,4771,2013.0,-0.04927377561535689
+color imaging conference,16,1468,2005.0,0.15517411085098198
+combinatorica,11,1097,2000.0,0.43632384954632764
+communication systems and networks,5,1285,2013.0,0.001122363277673214
+communications in statistics - simulation and computation,8,1589,2014.0,0.033223597059738576
+communications of the acm,21,7877,1998.0,0.080970504792613
+communications of the ais,2,1043,2008.0,0.1642567551026855
+compiler construction,21,1238,2005.0,-0.047494542875778305
+complexity,21,1147,2009.0,-0.037630005012437615
+computational and mathematical methods in medicine,8,1015,2014.0,-0.0413059050778264
+computational biology and chemistry,18,1480,2004.0,0.3553802592806704
+computational intelligence,19,1722,2005.0,0.24504908685136262
+computational intelligence and security,19,2574,2009.0,0.17991903554990316
+computational learning theory,19,1243,2004.0,0.12104816331160625
+computational optimization and applications,6,1329,2010.0,0.005428073636447833
+computational science and engineering,21,1798,2011.0,-0.06360748892836027
+computational statistics & data analysis,8,3484,2010.0,0.025289913215387528
+computer aided geometric design,1,1234,2006.0,0.10657916238578365
+computer aided systems theory,21,1012,2007.0,-0.017965837359287782
+computer aided verification,9,1218,2005.0,0.05115270577636456
+computer analysis of images and patterns,16,1312,2007.0,0.4678702436791218
+computer and communications security,21,2183,2012.0,0.030449663168015395
+computer and information technology,21,2617,2010.0,-0.07398987095811997
+computer assisted radiology and surgery,16,1879,2008.0,0.15641260071587365
+computer communications,5,4456,2007.0,0.4465366017543628
+computer graphics forum,1,3015,2010.0,0.28635103353864144
+computer methods and programs in biomedicine,8,2165,2011.0,-0.04539653131986751
+computer networks,5,3588,2010.0,0.4557507774955491
+computer physics communications,6,2834,2011.0,0.11855537757226257
+computer science and software engineering,21,1572,2008.0,-0.06289588977344196
+computer software and applications conference,15,4067,2007.0,0.370873057151066
+computer standards & interfaces,21,1023,2010.0,0.07528934965948288
+computer supported collaborative learning,20,1041,2007.0,0.5785348423270993
+computer supported cooperative work in design,21,2153,2008.0,0.1313277990118543
+computer vision and image understanding,16,1896,2008.0,0.41902378754358266
+computer vision and pattern recognition,16,9809,2009.0,0.4041143496356455
+computer-aided design,1,2385,2006.0,0.21423005051724148
+computer-based medical systems,21,1272,2007.0,-0.03608540825490005
+computers & chemical engineering,10,3377,2012.0,-0.002968587421213744
+computers & electrical engineering,5,1644,2013.0,0.05237314715342888
+computers & geosciences,8,2317,2011.0,-0.06087251052206043
+computers & graphics,1,1856,2003.0,0.31864200238399715
+computers & industrial engineering,10,2701,2013.0,0.19233085729793625
+computers & mathematics with applications,6,4417,2011.0,0.4524407092848084
+computers & operations research,10,4275,2009.0,0.3085620002866464
+computers & security,21,1416,2007.0,0.059476524519894894
+computers in biology and medicine,8,2113,2013.0,-0.028693832971260106
+computers in education,20,2543,2011.0,0.6182838232209025
+computers in human behavior,2,3680,2013.0,0.05428473991721351
+computers in industry,21,1144,2010.0,0.09542498340863288
+computing,6,2110,1992.0,0.19294330978745405
+computing and combinatorics conference,11,1087,2005.0,0.290781940768647
+computing in science and engineering,21,1272,2008.0,0.018192834964866563
+concurrency and computation: practice and experience,23,2724,2011.0,0.32213263842369566
+conference of the international speech communication association,8,13509,2007.0,0.0320863024250046
+conference on advanced information systems engineering,21,1832,2006.0,-0.02316349485189463
+conference on computer supported cooperative work,2,2552,2012.0,0.12989809604839175
+conference on computers and accessibility,21,1029,2010.0,0.04604726666188275
+conference on decision and control,14,12139,2012.0,0.5790907633949338
+conference on information and knowledge management,3,4483,2010.0,0.18667178234546114
+conference on information sciences and systems,4,1648,2011.0,0.4722193156021968
+conference on multimedia modeling,13,1302,2011.0,0.3057634945446749
+"conference on object-oriented programming systems, languages, and applications",15,1332,2006.0,0.38625277796840257
+conference on scientific computing,21,1476,1990.0,0.005173723184591422
+congress on evolutionary computation,19,6756,2010.0,0.082903157986483
+custom integrated circuits conference,22,1898,2009.0,0.36447091859948105
+"cyberpsychology, behavior, and social networking",2,1298,2009.0,0.12293303875508019
+data and knowledge engineering,3,1346,2007.0,0.18524057146940173
+data compression conference,13,1922,2006.0,0.34013851875424533
+database and expert systems applications,3,4017,2004.0,0.14062408385424396
+database systems for advanced applications,3,1638,2010.0,0.19091779290521815
+decision support systems,2,2768,2008.0,0.019470280721033798
+defect and fault tolerance in vlsi and nanotechnology systems,17,1061,2006.0,0.3546667635211868
+dependable systems and networks,21,1380,2009.0,-0.08295600343244013
+design automation conference,0,6163,2000.0,0.4582968519596622
+"design, automation, and test in europe",0,5267,2009.0,0.4895675776478435
+"designs, codes and cryptography",9,1764,2009.0,0.06817718853478662
+digital signal processing,8,1643,2012.0,0.09523679166880908
+digital systems design,0,1500,2010.0,0.4887139473583899
+discrete and computational geometry,11,1683,2005.0,0.14551269709117123
+discrete applied mathematics,11,5337,2007.0,0.46199797477551857
+discrete mathematics,11,10167,2002.0,0.41407753109104994
+educational technology & society,20,1082,2009.0,0.621435469044268
+electronic colloquium on computational complexity,9,2419,2009.0,0.18599524503332834
+electronic commerce,10,1210,2009.0,0.0204585964695188
+electronic government,2,1030,2008.0,0.12515807983253105
+electronic journal of combinatorics,11,2253,2009.5,0.3877428314922067
+electronic notes in discrete mathematics,11,2123,2009.0,0.43506014955590067
+electronic notes in theoretical computer science,9,4274,2006.0,0.06090646450571384
+electronic proceedings in theoretical computer science,9,1357,2013.0,0.1609974370235193
+embedded and ubiquitous computing,5,1119,2007.0,0.342341577754007
+emerging technologies and factory automation,21,3068,2011.0,0.07254277925203413
+empirical methods in natural language processing,3,2020,2012.0,-0.047960471498295416
+engineering applications of artificial intelligence,19,1832,2012.0,0.3058494167214355
+enterprise distributed object computing,21,1004,2008.0,-0.028426174560939984
+entropy,8,1527,2014.0,-0.09089394996195561
+environmental modelling and software,21,2446,2011.0,0.01339833219602612
+eurasip journal on advances in signal processing,8,3200,2009.0,0.017369096535344915
+eurasip journal on wireless communications and networking,4,2587,2012.0,0.3812986144919211
+european conference on artificial intelligence,19,2688,2004.0,0.13294617885822707
+european conference on computer vision,16,3406,2010.0,0.41909530728679684
+european conference on information retrieval,3,1223,2011.0,0.19443139436436888
+european conference on information systems,2,3552,2008.5,0.11702718973462461
+european conference on parallel processing,23,2995,2005.0,0.4402519959699284
+european conference on principles of data mining and knowledge discovery,19,1812,2009.0,0.2007322000682893
+european journal of combinatorics,11,3086,2007.0,0.3127596472363036
+european journal of operational research,10,9983,2008.0,0.3332526121041443
+european symposium on algorithms,11,1499,2006.0,0.14336890030929045
+european transactions on telecommunications,4,1006,2000.0,0.38944112636428946
+expert systems with applications,19,9491,2011.0,0.2872262554278415
+extending database technology,3,1486,2009.0,0.23575890603490351
+federated conference on computer science and information systems,21,1114,2014.0,0.01653729708324034
+field programmable gate arrays,0,1119,2009.0,0.33479265420069865
+field-programmable logic and applications,0,1351,2007.0,0.33236672956255703
+first monday,2,1028,2010.0,0.17577007422844565
+formal methods,15,3011,2008.0,0.2562432742710568
+foundations of computer science,9,2700,1997.0,0.04092792622504428
+foundations of software engineering,15,1159,2010.0,0.5310501376904666
+foundations of software technology and theoretical computer science,9,1037,2002.0,0.25955150991750914
+fundamenta informaticae,9,2502,2008.0,0.18854787266494705
+future generation computer systems,23,2635,2010.0,0.36451338459017446
+fuzzy sets and systems,12,3951,2006.0,0.69020329819905
+fuzzy systems and knowledge discovery,19,4976,2010.0,0.2920696783629628
+games and economic behavior,9,1267,2010.0,0.0027154439897497324
+genetic and evolutionary computation conference,19,5515,2009.0,0.13557210280000573
+global communications conference,4,15850,2010.0,0.4166899594708021
+granular computing,19,1786,2009.0,0.31097693161109524
+"graphical models \/graphical models and image processing \/computer vision, graphics, and image processing",16,1105,1993.0,0.10139581365304724
+graphs and combinatorics,11,1824,2007.0,0.38858427613700974
+great lakes symposium on vlsi,0,1823,2007.0,0.3737539437304789
+grid and cooperative computing,23,1080,2005.0,0.24378161178509056
+grid computing,23,1819,2008.0,0.32002546462931925
+hawaii international conference on system sciences,2,10220,2007.0,0.07896892998008709
+high performance computing and communications,23,1612,2013.0,0.21162653822688274
+human factors,21,1415,2008.0,0.046470786076192525
+human factors in computing systems,21,13120,2011.0,0.026527452474194715
+human-robot interaction,7,1046,2012.0,0.40100806792871907
+iberoamerican congress on pattern recognition,16,1282,2009.0,0.30757813627829167
+ibm journal of research and development,21,1748,1999.0,-0.09682507451564074
+ibm systems journal,21,1015,1998.0,-0.01742146008397453
+ieee access,5,2088,2016.0,0.07144236870435462
+ieee communications letters,4,6576,2012.0,0.5411277971371565
+ieee communications magazine,5,1900,2014.0,0.32997773762043864
+ieee computer,21,3822,2004.0,0.006934934281106491
+ieee computer graphics and applications,1,1886,2002.0,0.30383654611514554
+ieee design & test of computers,0,1318,2006.0,0.11243490826604197
+ieee geoscience and remote sensing letters,8,3110,2013.0,-0.0017679614017827583
+ieee intelligent systems,21,1512,2006.0,0.07285103517136897
+ieee international conference on cloud computing technology and science,23,2940,2014.0,0.12858591125092808
+ieee international conference on fuzzy systems,12,4769,2009.0,0.714353960993631
+ieee international conference on high performance computing data and analytics,23,6120,2010.0,0.4172122460110483
+ieee internet computing,21,1653,2009.0,0.06738330516290489
+ieee journal of solid-state circuits,22,1549,2013.0,0.34049049801810033
+ieee journal on selected areas in communications,4,5199,2003.0,0.29107950991862036
+ieee signal processing letters,8,3581,2012.0,0.07207922050935882
+ieee software,15,2150,2005.0,0.4413703725452098
+ieee symposium on security and privacy,21,2190,2010.0,0.08023830477778762
+"ieee transactions on acoustics, speech, and signal processing",8,1223,1988.0,0.14930645012855692
+ieee transactions on aerospace and electronic systems,8,1610,2014.0,0.09799267204016371
+"ieee transactions on audio, speech, and language processing",8,2119,2012.0,0.0837778389240194
+ieee transactions on automatic control,14,5557,2010.0,0.5559810134950519
+ieee transactions on automation science and engineering,21,1135,2013.0,-0.025926094447934145
+ieee transactions on biomedical engineering,8,4911,2010.0,0.03605965805493448
+ieee transactions on broadcasting,4,1019,2010.0,0.20304258783773424
+ieee transactions on circuits and systems for video technology,13,3153,2008.0,0.4648256489246017
+ieee transactions on circuits and systems i-regular papers,22,3313,2011.0,0.36502152754173683
+ieee transactions on circuits and systems ii-express briefs,22,2540,2010.0,0.3730838490741956
+ieee transactions on communications,4,8738,2005.0,0.5108022674333853
+ieee transactions on computer-aided design of integrated circuits and systems,0,4330,2005.0,0.3589283840459097
+ieee transactions on computers,0,5778,1998.0,0.11220306290314275
+ieee transactions on consumer electronics,13,3109,2008.0,0.21107013409719635
+ieee transactions on control systems and technology,14,2697,2010.0,0.4434906372676068
+ieee transactions on education,20,1007,2008.0,0.45526544633919064
+ieee transactions on fuzzy systems,12,1847,2008.0,0.6985478162666614
+ieee transactions on geoscience and remote sensing,8,7620,2009.0,0.06286505785633562
+ieee transactions on image processing,16,5751,2011.0,0.18947399235969092
+ieee transactions on industrial electronics,22,7548,2011.0,0.06239798522886119
+ieee transactions on industrial informatics,21,1356,2014.0,-0.05072118565043526
+ieee transactions on information forensics and security,8,1521,2013.0,-0.13300668181927638
+ieee transactions on information theory,4,10525,2005.0,0.14597233246625974
+ieee transactions on instrumentation and measurement,22,5511,2008.0,0.1760738551006223
+ieee transactions on intelligent transportation systems,21,1961,2014.0,-0.04027141033258424
+ieee transactions on knowledge and data engineering,3,3046,2009.0,0.0486624185552766
+ieee transactions on medical imaging,16,3269,2008.5,0.24311840290747463
+ieee transactions on mobile computing,5,1907,2013.0,0.3064231168621166
+ieee transactions on multimedia,13,2099,2012.0,0.5035074686911153
+ieee transactions on neural networks,19,4061,2007.0,0.2539021644655431
+ieee transactions on parallel and distributed systems,23,3532,2009.0,0.21370936138512645
+ieee transactions on pattern analysis and machine intelligence,16,4965,2005.0,0.42510020728647663
+ieee transactions on reliability,21,1320,2011.0,-0.026277657268171023
+ieee transactions on robotics,7,1504,2011.0,0.5095349526511455
+ieee transactions on signal processing,8,10133,2007.0,-0.0756264691520017
+ieee transactions on smart grid,22,1675,2015.0,0.03786365527616387
+ieee transactions on software engineering,15,2891,1994.0,0.45009379088925255
+"ieee transactions on systems, man, and cybernetics",19,1281,2015.0,0.18737438294944359
+ieee transactions on vehicular technology,4,6024,2012.0,0.515272188191039
+ieee transactions on very large scale integration systems,0,3905,2010.0,0.2501523686245492
+ieee transactions on visualization and computer graphics,1,2667,2011.0,0.3423724550521192
+ieee transactions on wireless communications,4,6660,2010.0,0.5109972256135674
+ieee virtual reality conference,1,1820,2008.0,0.22243887572767435
+ieee visualization,1,1055,1999.0,0.3328611738557919
+ieee wireless communications,5,1078,2011.0,0.29598262740245196
+ieee-ras international conference on humanoid robots,7,1459,2012.0,0.5458690067895432
+ieee/acm transactions on computational biology and bioinformatics,18,1180,2012.0,0.285376383144137
+ieee\/acm transactions on networking,5,2508,2009.0,0.27444895295453126
+ieice electronics express,22,2788,2012.0,0.26072943649473573
+ieice transactions on communications,4,5229,2009.0,0.38183763400354326
+ieice transactions on electronics,22,2872,2010.0,0.35368534396332557
+"ieice transactions on fundamentals of electronics, communications and computer sciences",8,4557,2010.0,-0.11232216245110879
+ieice transactions on information and systems,21,4464,2010.0,-0.09484609945779385
+iet communications,4,2555,2012.0,0.5407723195562283
+image and vision computing,16,2201,2007.0,0.4534080887012676
+industrial and engineering applications of artificial intelligence and expert systems,19,2503,2004.0,0.21847640267703616
+industrial management and data systems,2,1173,2009.0,0.14202148351441968
+information & computation,9,2120,1996.0,0.33842989060914846
+information & management,2,1501,2003.0,0.22028157473212925
+information & software technology,15,1930,2009.0,0.4771310095456897
+information processing and management,3,1786,2006.0,0.13347482125479804
+information processing letters,11,5468,2001.0,0.1376644887377633
+information reuse and integration,3,1312,2010.0,-0.041857273696597835
+information sciences,19,6873,2012.0,0.28655775384080706
+"information sciences, signal processing and their applications",8,1806,2005.0,0.029494653273917235
+information systems,3,1328,2007.0,0.143335080388559
+integrated network management,5,1189,2011.0,0.15218241061899318
+intelligence and security informatics,21,1299,2011.0,0.055368675751369105
+intelligent data analysis,19,1376,2009.5,0.2695574837358827
+intelligent data engineering and automated learning,19,1214,2008.0,0.3663173933226464
+intelligent information hiding and multimedia signal processing,13,1647,2009.0,0.1529681047393882
+intelligent robots and systems,7,14698,2008.0,0.6427757313511883
+intelligent systems design and applications,19,2091,2009.0,0.33201645950076375
+intelligent tutoring systems,20,1232,2008.0,0.453433933030006
+intelligent user interfaces,21,1488,2009.0,0.026898539292378912
+interactions,21,1534,2009.0,0.06573981839406674
+international acm sigir conference on research and development in information retrieval,3,4104,2008.0,0.19173403941172404
+international colloquium on automata languages and programming,9,1145,2002.0,0.07999061600925755
+"international colloquium on automata, languages and programming",9,1647,2003.0,0.22306623786702154
+international conference of the ieee engineering in medicine and biology society,8,4609,2015.0,-0.021053906470007856
+international conference on acoustics speech and signal processing,8,2476,1998.0,0.11721959198360495
+"international conference on acoustics, speech, and signal processing",8,26621,2007.0,0.10665619136239064
+international conference on advanced learning technologies,20,3177,2008.0,0.6037522105764443
+international conference on agents and artificial intelligence,21,1148,2013.0,-0.057076740937221086
+international conference on artificial intelligence and soft computing,19,1158,2012.0,0.3596411930353054
+international conference on artificial neural networks,19,2958,2007.0,0.33600373986120124
+international conference on bioinformatics,18,1280,2013.0,0.27936205127156555
+international conference on biometrics,16,1050,2012.0,0.22524936049209193
+international conference on cloud computing,23,1936,2013.0,0.1420565376522269
+international conference on cluster computing,23,1195,2009.0,0.43670756993193327
+international conference on communications,4,17679,2010.0,0.3618324256899615
+international conference on computational linguistics,3,4350,2006.0,-0.0012098264593557021
+international conference on computational science and its applications,21,4253,2009.0,0.034280448166537233
+international conference on computer aided design,0,3610,2003.0,0.43129418275717457
+international conference on computer communications,5,7159,2008.0,0.31447952951122804
+international conference on computer communications and networks,5,2406,2008.0,0.4556201347908946
+international conference on computer design,0,2332,2003.5,0.49408297105815085
+international conference on computer graphics and interactive techniques,1,10304,2007.0,0.25288621661304683
+international conference on computer vision,16,4412,2010.0,0.4235532010834731
+international conference on computer vision theory and applications,16,1715,2013.0,0.32585189779907425
+international conference on conceptual modeling,3,1552,2007.0,0.06449107196814403
+international conference on conceptual structures,21,6165,2007.0,-0.0755883886880384
+international conference on control and automation,14,1465,2013.0,0.38161598703738114
+"international conference on control, automation, robotics and vision",14,2607,2008.0,0.09564607587904247
+international conference on data engineering,3,4470,2007.0,0.21390081862527127
+international conference on data mining,19,4319,2011.0,0.17386731303537328
+international conference on distributed computing systems,5,3550,2004.0,0.051352154401094335
+international conference on document analysis and recognition,16,2700,2005.0,0.22087412342801288
+international conference on enterprise information systems,21,3780,2008.0,0.1222633224186969
+international conference on functional programming,9,1068,2001.0,-0.029476793037087945
+international conference on human computer interaction,21,4509,2009.0,0.05265180018347077
+international conference on human-computer interaction,21,2697,2013.0,0.08791614329941
+international conference on image analysis and processing,16,1518,2007.0,0.4238832288971727
+international conference on image analysis and recognition,16,1359,2009.0,0.40722066168820276
+international conference on image processing,16,18336,2007.0,0.07556696204805163
+"international conference on informatics in control, automation and robotics",21,1452,2009.0,-0.101466189950866
+international conference on information and communication security,21,1199,2011.0,-0.01792410352632818
+international conference on information networking,5,1676,2008.0,0.44106344371536477
+international conference on information systems,2,4783,2011.0,0.12660946612719606
+international conference on information technology: new generations,21,1303,2010.0,0.10198407313975888
+international conference on intelligent computing,19,3315,2010.0,0.2226385162814132
+international conference on intelligent robotics and applications,7,1319,2012.0,0.5189722916733223
+international conference on logic programming,9,1863,2005.0,0.20508380781979774
+international conference on machine learning,19,3963,2009.0,0.2955843010128899
+international conference on machine learning and applications,19,1699,2011.0,0.3012603601400224
+international conference on machine learning and cybernetics,19,2088,2012.0,0.28801762166410455
+international conference on management of data,3,4826,2006.0,0.19819443441483447
+international conference on multimedia and expo,13,6584,2007.0,0.5209986085925657
+international conference on multimodal interfaces,21,1155,2010.0,-0.0020434437659150387
+international conference on networking,5,2030,2007.0,0.40665745762047956
+international conference on networks,5,1065,2006.0,0.4376652700591988
+international conference on neural information processing,19,3388,2011.0,0.3138722096832066
+international conference on parallel and distributed systems,23,2208,2007.0,0.25661218285318016
+international conference on parallel processing,23,4599,2001.0,0.3946118096041482
+international conference on pattern recognition,16,9584,2008.0,0.41106162381994527
+international conference on pervasive computing,21,1306,2012.0,0.04142719095204402
+international conference on robotics and automation,7,19942,2006.0,0.5998785811258402
+international conference on service oriented computing,21,1136,2010.0,0.020805196109164432
+international conference on social computing,2,1147,2012.0,0.06872768472543325
+international conference on software engineering,15,5759,2009.0,0.5202664848426917
+international conference on software maintenance,15,1419,2008.0,0.5047249596466366
+international conference on supercomputing,23,1630,2005.0,0.25563351562080566
+international conference on swarm intelligence,19,1061,2013.0,0.2243398233231313
+international conference on systems,21,1139,1999.0,0.13569579464617235
+international conference on telecommunications,4,1996,2013.0,0.07350647839105731
+international conference on tools with artificial intelligence,19,2569,2007.0,0.29385389035267395
+international conference on ubiquitous information management and communication,21,1086,2012.0,-0.1651325011784094
+international conference on ultra modern telecommunications,5,1059,2011.0,0.2522315250278307
+international conference on vlsi design,0,2286,2005.0,0.3854254626132063
+international conference on web engineering,3,1070,2010.0,0.10327449675753975
+international conference on web information systems and technologies,3,1236,2010.0,0.04407109594802307
+international conference on web services,3,1580,2009.0,0.030134387489170057
+international conference on wireless communications and mobile computing,5,2407,2011.0,0.13180128369912555
+international cryptology conference,9,1344,1999.0,0.037675708910531
+international geoscience and remote sensing symposium,8,15390,2011.0,0.04989043000503687
+international joint conference on artificial intelligence,19,6882,2005.0,0.20435075278927892
+international joint conference on neural network,19,1274,2006.0,0.33336166497267494
+international journal of applied earth observation and geoinformation,8,1165,2014.0,0.0777904632947916
+international journal of approximate reasoning,19,1499,2009.0,0.18371083444642805
+international journal of bifurcation and chaos,14,3115,2008.0,0.07108337755514357
+international journal of communication systems,4,1813,2012.0,0.014520876159659525
+international journal of computer integrated manufacturing,21,1203,2010.0,0.07576615565128078
+international journal of computer mathematics,6,2409,2010.0,0.4345401273776711
+international journal of computer vision,16,1686,2007.0,0.4072237142558538
+international journal of control,14,1810,2012.0,0.5702330916595887
+international journal of distributed sensor networks,5,2577,2014.0,0.3368449936397381
+international journal of geographical information science,21,1640,2010.5,-0.04381211437636891
+international journal of human-computer studies \/ international journal of man-machine studies,21,2006,2003.0,0.042318071495827496
+international journal of intelligent systems,19,1506,2005.0,0.13029579175997794
+international journal of medical informatics,2,1771,2010.0,0.14989410922481472
+international journal of pattern recognition and artificial intelligence,16,1487,2005.0,0.24691587576649712
+international journal of systems science,14,2830,2011.0,0.5312087615773272
+international parallel and distributed processing symposium,23,6084,2007.0,0.3348664421217638
+international semantic web conference,3,1976,2011.0,0.22458447063672463
+international solid-state circuits conference,22,2299,2012.0,0.34376320474421196
+international symposium on algorithms and computation,11,1503,2007.0,0.3074202781606131
+international symposium on biomedical imaging,16,4705,2011.0,0.26564744483862257
+international symposium on circuits and systems,22,16945,2006.0,0.188153084614061
+international symposium on computer architecture,0,1673,1999.0,0.0898825382008042
+international symposium on computers and communications,5,3013,2008.0,0.4463414008959244
+international symposium on information theory,4,5946,2011.0,0.2899912524131968
+international symposium on low power electronics and design,22,1329,2008.0,0.06927836458948675
+international symposium on microarchitecture,0,2421,2002.0,0.19476044677165533
+international symposium on mixed and augmented reality,1,1081,2011.0,0.15597234693083445
+international symposium on multimedia,13,1349,2009.0,0.4331094570880216
+international symposium on neural networks,19,8637,2009.0,0.3178419823446696
+international symposium on parallel and distributed processing and applications,23,1032,2008.0,0.25946426033801545
+international symposium on quality electronic design,0,1838,2009.0,0.19658665655978488
+international symposium on software reliability engineering,15,1251,2010.0,0.38695184289170587
+international symposium on symbolic and algebraic computation,9,1434,2002.0,0.0001355803499823309
+international symposium on visual computing,16,1824,2010.0,0.39297821046598463
+international symposium on wireless communication systems,4,1240,2012.0,0.5463767787043656
+international symposium/conference on music information retrieval,21,1463,2010.0,-0.013704444033318568
+international syposium on methodologies for intelligent systems,3,1091,2002.5,-0.1524600493678635
+international test conference,17,3554,2002.0,0.7153920443448205
+international workshop on security,21,1494,2010.0,0.010447642569293782
+international world wide web conferences,3,5303,2011.0,0.21206396126632654
+journal of advanced computational intelligence and intelligent informatics,19,1459,2009.0,0.18452916752709142
+journal of applied mathematics,6,1394,2013.0,0.2970950233799028
+journal of approximation theory,6,1195,2009.0,0.024636194639815166
+journal of biomedical informatics,2,1579,2011.0,-0.019448037846325292
+journal of chemical information and computer sciences,18,1988,1998.0,0.05777880325842856
+journal of chemical information and modeling,18,3011,2011.0,0.24309408975532124
+"journal of circuits, systems, and computers",22,1451,2011.0,0.1462710016999454
+journal of cognitive neuroscience,21,2341,2011.0,-0.028558500259885752
+journal of combinatorial optimization,11,1208,2012.0,0.31496004670653416
+journal of combinatorial theory,11,4846,2001.0,0.37627034532354026
+journal of communications and networks,4,1016,2010.0,0.39693935868809427
+journal of computational and applied mathematics,6,3432,2014.0,0.49054381226112326
+journal of computational biology,18,1446,2008.0,0.3356965853378388
+journal of computational chemistry,18,4658,2008.0,0.12810512957450734
+journal of computational physics,6,5938,2012.0,0.3890725339996207
+journal of computer and system sciences,9,1755,2002.0,0.24496786603598442
+journal of computer applications in technology,21,1070,2010.0,-0.029918660939250163
+journal of computer science and technology,21,1734,2008.0,-0.06125803491372348
+journal of computer-aided molecular design,18,1740,2007.0,0.2216927412962774
+journal of computers,19,1136,2012.0,0.14959517660752505
+journal of digital imaging,16,1316,2011.0,0.18508028307108773
+journal of documentation,2,1141,2007.0,0.21396032686401814
+journal of economic theory,9,1319,2009.0,-0.03196497591770655
+journal of electronic imaging,16,2150,2009.0,0.10732848162248888
+journal of electronic testing,17,1113,2005.0,0.7815986333902365
+journal of global optimization,10,2157,2009.0,0.0682508155009517
+journal of graph theory,11,2480,2000.0,0.3064936801659648
+journal of information science,2,1220,2004.0,0.16001273948202596
+journal of information science and engineering,21,1332,2007.0,-0.06574578315105574
+journal of intelligent and fuzzy systems,12,2051,2014.0,0.6626555039837676
+journal of intelligent and robotic systems,7,2014,2009.0,0.30450327884088385
+journal of intelligent manufacturing,21,1646,2009.0,-0.07684860255153156
+journal of knowledge management,2,1175,2009.0,0.06277633312434588
+journal of machine learning research,19,1621,2011.0,0.24014114347179522
+journal of machine vision and applications,16,1354,2000.0,0.4100336690528722
+journal of management information systems,2,1032,2005.0,0.20946525781692527
+journal of mathematical imaging and vision,16,1084,2009.0,0.33487873290636866
+journal of medical systems,2,1677,2012.0,0.019819043450360414
+journal of multivariate analysis,8,1375,2013.0,0.029640931889705773
+journal of network and computer applications,5,1662,2013.0,0.4475800902221963
+journal of optimization theory and applications,6,1273,2014.0,-0.023535953910169206
+journal of parallel and distributed computing,23,2665,2005.0,0.34151508981903483
+journal of philosophical logic,9,1036,1997.0,0.2313994341372174
+journal of scientific computing,6,1576,2012.0,0.4386210849052707
+journal of software,21,1013,2012.0,0.010322456381547978
+journal of symbolic computation,9,1855,2003.0,0.06986963740305913
+journal of symbolic logic,9,3151,1989.0,0.2508330899665182
+journal of systems and software,15,3309,2008.0,0.40276486050268107
+journal of systems architecture,0,1192,2008.0,0.13166842585517013
+journal of the acm,9,2310,1980.0,0.19117082853109382
+journal of the american medical informatics association,2,1345,2014.0,0.13338856909124314
+journal of the american society for information science,2,1858,1989.0,0.08215557013084622
+journal of the association for information science and technology,2,2983,2009.5,0.12126711831275795
+journal of the operational research society,10,1301,2013.0,0.1736944479041163
+journal of universal computer science,21,1933,2008.0,0.08213438534030121
+journal of visual communication and image representation,13,1696,2012.0,0.19895050608563528
+knowledge and information systems,3,1153,2012.0,-0.10525035049006151
+knowledge based systems,19,2718,2013.0,0.25992578874206335
+knowledge discovery and data mining,3,4838,2009.0,-0.08207523512650369
+ksii transactions on internet and information systems,5,1159,2014.0,0.08593689685606908
+kybernetika,9,1086,2001.0,-0.07243296833831026
+language resources and evaluation,3,4437,2010.0,0.02178156341798689
+lecture notes in computer science,21,32137,2004.0,-0.03107680533952243
+local computer networks,5,2674,2008.0,0.4854610385607768
+logic in computer science,9,1252,2002.0,0.32208800388695563
+machine learning,19,1199,2006.0,0.3052185499391034
+machine vision applications,16,1429,2011.0,0.43900144642878836
+management science,2,2160,2009.0,-0.05223025170006549
+mathematical and computer modelling,6,2487,2009.0,0.07732660461460192
+mathematical foundations of computer science,9,1964,1999.0,0.23970925643798793
+mathematical logic quarterly,9,1730,1999.0,0.2899541787645672
+mathematical methods of operations research,10,1578,1999.0,0.22300933027330933
+mathematical programming,10,3251,1998.0,0.05934580918468857
+mathematics and computers in simulation,6,2013,2009.0,0.257782465727894
+mathematics of computation,6,2160,2007.0,0.38935315273718185
+mathematics of operations research,10,1745,1998.0,0.21011170770392815
+measurement and modeling of computer systems,23,2374,2005.0,0.05760315530819165
+medical & biological engineering & computing,8,1637,2011.0,0.0663436755246818
+medical image analysis,16,1267,2012.0,0.2548498192169492
+medical image computing and computer assisted intervention,16,3370,2008.0,0.27204380477473794
+medical informatics europe,2,1552,2011.0,0.04293850145772787
+meeting of the association for computational linguistics,3,4738,2009.0,-0.015216868558111213
+mexican international conference on artificial intelligence,19,1209,2010.0,0.34356284446549784
+microelectronics journal,22,2552,2009.0,0.31513305859686475
+microelectronics reliability,22,4523,2010.0,0.1255489387697043
+microprocessors and microsystems,0,1617,2007.0,0.3819445378924521
+mobile adhoc and sensor systems,5,1466,2009.0,0.36790158086311714
+mobile data management,5,1037,2009.0,0.21745179963979785
+mobile networks and applications,5,1124,2010.0,0.422821202581016
+multimedia signal processing,13,1761,2007.0,0.5144973816297224
+multimedia tools and applications,13,4192,2015.0,0.4202105240699683
+nano/micro engineered and molecular systems,22,1083,2011.0,0.19807576022919146
+national conference on artificial intelligence,19,10604,2008.0,0.16155920941564272
+network operations and management symposium,5,1464,2008.0,0.22339759422974534
+networks,11,1885,1999.0,0.12984101958138058
+neural computation,19,2430,2005.0,0.23069231372291543
+neural computing and applications,19,2426,2013.0,0.33507412708139167
+neural information processing systems,19,6354,2009.0,0.27406672303848806
+neural networks,19,2761,2004.0,0.2673362959525698
+neurocomputing,19,9579,2013.0,0.2761459692135468
+neuroimage,8,8804,2012.0,-0.002228213230359215
+new interfaces for musical expression,21,1083,2011.0,0.01642236703841414
+north american chapter of the association for computational linguistics,3,2679,2012.5,-0.018109553356915543
+nucleic acids research,18,5339,2006.0,0.33540449536329675
+numerical algorithms,6,1925,2008.0,0.45647338521061487
+numerische mathematik,6,1450,2007.0,0.4755231028623033
+operating systems review,23,1009,2003.0,0.1760339498123363
+operations research,10,4209,1992.0,0.38503239529754085
+operations research letters,10,1956,2008.0,0.3085606786113787
+pacific asia conference on information systems,2,2183,2011.0,0.14875509669210035
+parallel and distributed processing techniques and applications,23,2224,2003.0,0.21132209707634328
+parallel computing,23,4515,2003.0,0.32445971444134425
+parallel problem solving from nature,19,1191,2006.0,0.08769502127790327
+"parallel, distributed and network-based processing",23,1177,2011.0,0.42870400608566067
+pattern recognition,16,6177,2007.0,0.348917672138871
+pattern recognition letters,16,5084,2007.0,0.3457501406414105
+performance evaluation,10,1377,2004.0,-0.05566229756140436
+"personal, indoor and mobile radio communications",4,7822,2008.0,0.5192239825737743
+pervasive computing and communications,5,1131,2011.0,0.2377012970402485
+plos computational biology,18,4255,2012.0,0.2973875833846534
+principles and practice of constraint programming,10,1356,2005.0,0.10219395247452547
+principles of distributed computing,9,1502,2004.0,-0.006581996900372915
+procedia computer science,21,3162,2014.0,0.08656026625360319
+proceedings of spie,16,5526,2010.0,0.22933960632445208
+proceedings of the ieee,21,1895,2011.0,0.07989180765634422
+programming language design and implementation,15,1071,2005.5,0.10561408964757116
+quality and reliability engineering international,21,1178,2013.0,0.010713795690579174
+quantum information processing,9,1575,2014.0,0.019970269608284734
+queueing systems,10,1274,2002.0,0.14224894234080634
+random structures and algorithms,11,1051,2006.0,0.23259894193618272
+reliability engineering & system safety,21,2578,2011.0,-0.01368304483370211
+remote sensing,8,3343,2015.0,0.0711967379268214
+robot and human interactive communication,7,1831,2010.0,0.46595552597283435
+robot soccer world cup,7,1038,2005.0,0.44363315221828553
+robotica,7,2417,2002.0,0.4954221871321355
+robotics and autonomous systems,7,2233,2009.0,0.6044214082068752
+robotics and biomimetics,7,4484,2011.0,0.5704245629088851
+science in china series f: information sciences,8,2108,2012.0,-0.0976518807148768
+science of computer programming,15,1411,2012.0,0.3561200768762305
+scientometrics,2,4274,2009.0,0.15244925617753965
+security and communication networks,5,1468,2015.0,0.08690034873882571
+sensors,8,8656,2015.0,0.021988277437277697
+service oriented software engineering,21,1133,2012.0,0.062346855897554156
+siam international conference on data mining,19,1193,2010.0,0.16645149021113323
+siam journal on applied mathematics,6,1809,2006.0,0.27251338849150275
+siam journal on computing,11,2199,1996.0,0.1329925628357676
+siam journal on control and optimization,14,1699,2009.0,0.2103152242924949
+siam journal on discrete mathematics,11,1622,2008.0,0.4598576215796614
+siam journal on mathematical analysis,6,1423,2010.0,0.33245740842062693
+siam journal on matrix analysis and applications,6,1299,2007.0,0.2756976057244708
+siam journal on numerical analysis,6,1892,2008.0,0.44435392948001046
+siam journal on optimization,6,1477,2007.0,-0.0016774316101917435
+siam journal on scientific computing,6,2887,2009.0,0.45908878820319865
+signal processing,8,5456,2008.0,0.08982810676050716
+signal processing systems,0,2510,2009.0,0.23094196547942128
+signal processing-image communication,13,1475,2009.0,0.47155484715690393
+"signal, image and video processing",16,1004,2014.0,-0.007868975561014466
+sigplan notices,15,1464,1992.0,0.20795620656127475
+simulation,21,1109,2009.0,0.046504028572399526
+simulation modelling practice and theory,21,1247,2011.0,0.037068184398549045
+social choice and welfare,9,1041,2010.0,0.06179254431308164
+soft computing,19,8561,2012.0,0.3285732000924755
+software - practice and experience,15,2530,1996.0,0.19728751810222858
+software engineering and knowledge engineering,15,1972,2008.0,0.289809158359145
+speech communication,8,1819,2005.5,0.06624693602418359
+statistics and computing,8,1005,2011.0,-0.01675021523485509
+studia informatica universalis,8,1470,2013.0,-0.0951609981287184
+studia logica,9,1260,2004.0,0.23156311149370495
+supercomputing conference,23,1109,1997.0,0.3474433113745733
+symposium on applications and the internet,5,1031,2007.0,0.2532120913017612
+symposium on cloud computing,0,1235,2011.0,0.12700338492531033
+symposium on computational geometry,11,1412,2002.0,0.10719689498618905
+symposium on discrete algorithms,11,2858,2006.0,0.23816106587532263
+symposium on principles of programming languages,9,1298,2004.0,0.0019123203561287718
+symposium on the theory of computing,9,2629,1997.0,-0.018492569444210138
+symposium on theoretical aspects of computer science,9,1374,2001.0,0.07272488324717623
+synthese,9,2447,2010.0,0.13480171099277738
+system analysis and modeling,21,1051,2012.0,0.03813014551849505
+systems & control letters,14,1687,2011.0,0.5107427004054977
+systems and computers in japan,16,2452,1996.0,0.10401631755631288
+systems man and cybernetics,19,6902,2003.0,0.24825766563162052
+"systems, man and cybernetics",19,9754,2009.0,0.19938938486296715
+technical symposium on computer science education,20,5907,2006.0,0.3293576295741209
+telecommunication systems,5,1712,2012.0,0.3385002584516616
+text retrieval conference,3,1503,2005.0,0.03453350282960966
+the computer journal,21,2208,2003.0,0.05764214282806991
+the european symposium on artificial neural networks,19,1524,2007.0,0.3200196578283981
+the florida ai research society,19,2075,2007.0,0.16889824352760752
+the international journal of robotics research,7,1750,2006.0,0.5557932230623818
+the internet of things,5,2172,2015.0,0.1890925930861813
+the journal of supercomputing,23,2268,2013.0,0.41853880410774413
+the visual computer,1,1909,2009.0,0.12399650698409691
+theoretical computer science,9,8300,2006.0,0.19151371063960063
+theory of computing systems \/ mathematical systems theory,9,1407,2000.5,0.16646350007616642
+transportation science,10,1024,2005.0,0.34440171971439226
+ubiquitous computing,21,4376,2013.0,0.015655300342385364
+uncertainty in artificial intelligence,19,1984,2006.0,0.17138020925137953
+user interface software and technology,1,1362,2011.0,0.11801798138262505
+vehicular technology conference,4,12605,2010.0,0.5481565234900864
+very large data bases,3,4439,2007.0,0.20520035791889638
+visual communications and image processing,13,1410,2011.0,0.47055342700586916
+vlsi test symposium,17,1481,2004.0,0.7928697565347912
+web age information management,3,1077,2010.0,0.17590509932157866
+web information systems engineering,3,1318,2008.0,0.19893149324423554
+web intelligence,3,2358,2008.0,0.1711907872273601
+winter simulation conference,21,7690,2005.0,0.05568081058465367
+"wireless and mobile computing, networking and communications",5,1197,2011.0,0.2353079257671847
+wireless communications and networking conference,4,8549,2010.0,0.45506097722089994
+wireless networks,5,1751,2011.0,0.2723187138384056
+wireless personal communications,4,5514,2014.0,0.37494776955215425
+wirtschaftsinformatik \/ angewandte informatik,21,1854,2005.0,0.03345121223901746
+workshop on applications of computer vision,16,1384,2012.0,0.36550423512831415
+workshops on enabling technologies: infrastracture for collaborative enterprises,21,1137,2007.0,0.05201392426560594
+world of wireless mobile and multimedia networks,5,1188,2011.0,0.4453914908532307

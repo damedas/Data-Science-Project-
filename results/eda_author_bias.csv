@@ -1,0 +1,16 @@
+venue,papers in sample,% of papers with a top-10 author,top-10 terms kept without them,terms lost
+ICML,499,9.6,9,kernelized
+NeurIPS,500,9.4,8,"boldsymbol, svp"
+CVPR,500,10.6,8,"aus, voc"
+ICCV,500,10.0,9,catadioptric
+KDD,500,12.2,10,
+SIGMOD,498,10.2,8,"apm, declustering"
+VLDB,500,12.0,8,"convoy, materialized"
+ACL,500,10.2,9,paraphrases
+SIGIR,499,13.0,9,clef
+CHI,500,9.0,7,"fitts, smartwatches, tabletop"
+SIGGRAPH,491,9.6,9,sph
+ICRA,500,6.6,8,"humanoid, microrobot"
+INFOCOM,500,10.4,8,"roadway, strobe"
+ICSE,500,8.2,8,"eclipse, fep"
+STOC,499,10.8,8,"focs, nexp"

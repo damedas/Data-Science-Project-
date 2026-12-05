@@ -1,0 +1,25 @@
+cluster,venues,top words,largest venues,median year (mean over venues),year std,mean silhouette
+0,21,"design, power, hardware, chip, memory, performance, circuit, fpga","design automation conference; ieee transactions on computers; design, automation, and test in europe",2005.9,3.8,0.304
+1,12,"visualization, surface, virtual, rendering, surfaces, data, reality, user",international conference on computer...; computer graphics forum; ieee transactions on visualization...,2006.9,3.9,0.232
+2,32,"information, social, knowledge, research, study, data, health, systems",hawaii international conference on...; international conference on...; scientometrics,2008.9,4.5,0.104
+3,36,"web, data, query, information, based, search, semantic, model",international world wide web conferences; knowledge discovery and data mining; international conference on...,2008.6,2.4,0.095
+4,23,"channel, networks, performance, network, wireless, scheme, interference, proposed",international conference on...; global communications conference; vehicular technology conference,2009.6,3.4,0.386
+5,39,"network, networks, wireless, mobile, sensor, based, data, routing",international conference on computer...; advanced information networking and...; computer communications,2010.3,2.8,0.292
+6,25,"method, equations, numerical, problems, equation, problem, convergence, solution",applied mathematics and computation; journal of computational physics; computers & mathematics with...,2008.4,5.0,0.286
+7,14,"robot, robots, control, human, motion, robotic, based, humanoid",international conference on robotics...; intelligent robots and systems; robotics and biomimetics,2008.7,3.0,0.522
+8,37,"data, based, method, model, using, speech, proposed, algorithm",international conference on...; international geoscience and remote...; conference of the international...,2010.3,5.1,0.014
+9,42,"logic, problem, theory, algorithm, time, complexity, systems, set",theoretical computer science; electronic notes in theoretical...; journal of symbolic logic,2002.4,6.3,0.132
+10,18,"problem, problems, time, model, algorithm, optimal, optimization, programming",european journal of operational research; computers & operations research; operations research,2005.8,6.0,0.185
+11,24,"graphs, graph, problem, vertices, number, vertex, algorithm, set",discrete mathematics; information processing letters; discrete applied mathematics,2004.8,3.8,0.286
+12,4,"fuzzy, control, based, systems, sets, method, proposed, controller",ieee international conference on...; fuzzy sets and systems; journal of intelligent and fuzzy systems,2009.2,3.4,0.691
+13,15,"video, image, coding, based, proposed, method, images, algorithm",international conference on...; acm multimedia; multimedia tools and applications,2009.4,2.4,0.39
+14,14,"control, systems, time, stability, nonlinear, linear, controller, state",conference on decision and control; automatica; advances in computing and communications,2010.7,2.6,0.401
+15,19,"software, code, development, program, systems, language, model, engineering",international conference on software...; computer software and applications...; journal of systems and software,2005.8,5.5,0.39
+16,40,"image, images, method, recognition, based, segmentation, using, algorithm",international conference on image...; computer vision and pattern recognition; international conference on pattern...,2007.9,4.1,0.297
+17,5,"test, fault, faults, circuits, testing, scan, circuit, design",international test conference; vlsi test symposium; asian test symposium,2004.4,1.5,0.68
+18,16,"protein, gene, data, molecular, genes, binding, model, analysis",bioinformatics; bmc bioinformatics; nucleic acids research,2008.9,3.9,0.253
+19,58,"learning, algorithm, based, data, neural, model, fuzzy, method","national conference on artificial...; systems, man and cybernetics; neurocomputing",2008.7,3.1,0.243
+20,9,"learning, students, student, teaching, educational, education, course, computer",technical symposium on computer...; international conference on advanced...; computers in education,2008.3,1.4,0.528
+21,90,"based, systems, data, model, design, information, paper, process",lecture notes in computer science; human factors in computing systems; communications of the acm,2008.7,4.1,0.01
+22,17,"power, voltage, cmos, low, circuit, frequency, design, high",international symposium on circuits...; ieee transactions on industrial...; ieee transactions on instrumentation...,2010.2,2.2,0.236
+23,27,"parallel, performance, data, grid, computing, cloud, distributed, applications",ieee international conference on high...; international parallel and...; international conference on parallel...,2007.4,4.3,0.292

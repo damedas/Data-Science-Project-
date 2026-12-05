@@ -1,0 +1,5 @@
+method,silhouette,adjusted Rand vs K-Means
+hierarchical (ward),0.211,0.497
+hierarchical (average),0.146,0.042
+hierarchical (complete),0.129,0.198
+K-Means,0.219,1.0

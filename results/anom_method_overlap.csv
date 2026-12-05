@@ -1,0 +1,4 @@
+papers flagged by both (diagonal = by one method),citation (z-score),venue distance,isolation forest
+citation (z-score),331,6,55
+venue distance,6,4017,238
+isolation forest,55,238,2761

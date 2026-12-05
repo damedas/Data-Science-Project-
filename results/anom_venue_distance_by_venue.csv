@@ -1,0 +1,638 @@
+,sample,flagged,median_distance,closer_to_other,% flagged
+communications of the acm,489,5,0.9,5,1.0
+wirtschaftsinformatik \/ angewandte informatik,500,0,0.886,0,0.0
+journal of advanced computational intelligence and...,500,0,0.884,0,0.0
+annales des télécommunications,500,5,0.876,5,1.0
+lecture notes in computer science,500,5,0.863,5,1.0
+international conference on agents and artificial...,500,0,0.862,0,0.0
+kybernetika,500,4,0.86,4,0.8
+the computer journal,500,5,0.859,5,1.0
+ieee computer,500,12,0.858,10,2.4
+international conference on computational science and its...,500,5,0.856,5,1.0
+ieice transactions on information and systems,500,3,0.855,3,0.6
+computer aided systems theory,500,1,0.855,1,0.2
+journal of symbolic logic,500,1,0.853,1,0.2
+international conference on systems,500,7,0.853,7,1.4
+international conference on information technology: new...,500,7,0.852,7,1.4
+ibm journal of research and development,500,2,0.851,2,0.4
+journal of computer science and technology,500,7,0.851,7,1.4
+fundamenta informaticae,500,5,0.851,5,1.0
+the florida ai research society,500,5,0.849,5,1.0
+journal of universal computer science,500,5,0.848,5,1.0
+international conference on conceptual structures,500,10,0.848,10,2.0
+european conference on artificial intelligence,500,2,0.847,2,0.4
+"systems, man and cybernetics",500,13,0.847,13,2.6
+international conference on information and communication...,500,4,0.847,4,0.8
+computer science and software engineering,500,6,0.847,6,1.2
+computational intelligence,500,11,0.846,10,2.2
+international conference on human-computer interaction,500,4,0.846,4,0.8
+"ieice transactions on fundamentals of electronics,...",500,7,0.846,7,1.4
+computing in science and engineering,498,6,0.845,6,1.2
+canadian conference on electrical and computer engineering,500,5,0.845,5,1.0
+asian conference on intelligent information and database...,500,2,0.845,2,0.4
+computer and information technology,500,4,0.844,4,0.8
+journal of information science and engineering,500,3,0.844,3,0.6
+biomedical engineering and informatics,500,6,0.844,6,1.2
+science in china series f: information sciences,500,12,0.844,12,2.4
+journal of computer and system sciences,499,3,0.843,3,0.6
+ieice electronics express,500,0,0.843,0,0.0
+information processing letters,500,0,0.843,0,0.0
+acta informatica,498,3,0.843,3,0.6
+ambient intelligence,500,4,0.843,4,0.8
+mathematical and computer modelling,500,7,0.842,7,1.4
+acm symposium on applied computing,500,8,0.842,8,1.6
+computational intelligence and security,500,6,0.842,6,1.2
+journal of computer applications in technology,500,4,0.841,4,0.8
+ars combinatoria,499,0,0.841,0,0.0
+federated conference on computer science and information...,500,9,0.841,9,1.8
+international joint conference on artificial intelligence,497,12,0.841,12,2.4
+international conference on machine learning and cybernetics,500,4,0.84,4,0.8
+system analysis and modeling,500,2,0.84,2,0.4
+procedia computer science,499,14,0.84,14,2.8
+industrial and engineering applications of artificial...,500,7,0.84,7,1.4
+journal of the acm,496,4,0.84,4,0.8
+"international conference on informatics in control,...",500,1,0.839,1,0.2
+theory of computing systems \/ mathematical systems theory,500,8,0.839,8,1.6
+information sciences,500,5,0.839,5,1.0
+national conference on artificial intelligence,499,8,0.839,8,1.6
+computational science and engineering,500,11,0.838,11,2.2
+journal of computers,500,5,0.838,5,1.0
+international conference on intelligent computing,500,6,0.838,6,1.2
+conference on scientific computing,499,1,0.837,1,0.2
+ieee computer graphics and applications,496,3,0.837,3,0.6
+intelligent systems design and applications,500,5,0.837,5,1.0
+mathematical foundations of computer science,498,2,0.837,2,0.4
+computing,500,0,0.836,0,0.0
+"international colloquium on automata, languages and...",498,5,0.836,5,1.0
+electronic proceedings in theoretical computer science,500,16,0.836,16,3.2
+mexican international conference on artificial intelligence,500,5,0.836,5,1.0
+australian joint conference on artificial intelligence,500,8,0.836,8,1.6
+proceedings of the ieee,500,1,0.835,1,0.2
+international conference on computer graphics and...,491,15,0.835,13,3.1
+fuzzy systems and knowledge discovery,500,5,0.835,5,1.0
+international conference on ubiquitous information...,500,8,0.835,8,1.6
+journal of software,500,6,0.835,6,1.2
+information & computation,500,9,0.834,9,1.8
+international conference on tools with artificial...,500,8,0.833,8,1.6
+the european symposium on artificial neural networks,500,2,0.833,2,0.4
+intelligent information hiding and multimedia signal...,500,1,0.833,1,0.2
+decision support systems,500,1,0.831,1,0.2
+international conference on telecommunications,500,7,0.831,7,1.4
+ieee intelligent systems,499,5,0.831,5,1.0
+systems man and cybernetics,500,7,0.831,6,1.4
+international conference on information systems,500,4,0.831,4,0.8
+theoretical computer science,499,9,0.831,9,1.8
+operations research letters,500,8,0.831,8,1.6
+intelligent data engineering and automated learning,500,5,0.83,5,1.0
+studia informatica universalis,500,7,0.83,7,1.4
+"international conference on control, automation, robotics...",500,7,0.83,7,1.4
+hawaii international conference on system sciences,500,4,0.83,4,0.8
+applied mathematics letters,500,3,0.829,3,0.6
+cognitive science,500,4,0.828,4,0.8
+ieee transactions on computers,500,17,0.828,16,3.4
+database and expert systems applications,500,0,0.828,0,0.0
+mathematics and computers in simulation,500,9,0.828,9,1.8
+compiler construction,498,1,0.828,1,0.2
+annals of mathematics and artificial intelligence,500,5,0.828,5,1.0
+international syposium on methodologies for intelligent...,500,6,0.828,6,1.2
+journal of applied mathematics,500,0,0.827,0,0.0
+ieee internet computing,500,10,0.827,10,2.0
+international conference on enterprise information systems,500,1,0.827,1,0.2
+parallel and distributed processing techniques and...,500,0,0.827,0,0.0
+international conference of the ieee engineering in...,500,5,0.827,5,1.0
+computers & graphics,500,16,0.826,16,3.2
+"international conference on acoustics, speech, and signal...",500,7,0.825,7,1.4
+information reuse and integration,500,5,0.825,4,1.0
+electronic colloquium on computational complexity,500,0,0.825,0,0.0
+international colloquium on automata languages and...,497,7,0.825,7,1.4
+international conference on artificial neural networks,500,2,0.825,2,0.4
+international conference on neural information processing,500,6,0.825,6,1.2
+bioinformatics and bioengineering,500,3,0.825,3,0.6
+computer standards & interfaces,500,8,0.825,8,1.6
+ieee access,500,2,0.824,2,0.4
+communication systems and networks,500,9,0.824,9,1.8
+computers & electrical engineering,500,9,0.824,9,1.8
+synthese,500,5,0.824,5,1.0
+siam international conference on data mining,500,1,0.824,1,0.2
+human factors in computing systems,500,9,0.823,9,1.8
+advances in computing and communications,500,2,0.823,2,0.4
+ubiquitous computing,500,11,0.823,11,2.2
+"applicable algebra in engineering, communication and...",499,0,0.823,0,0.0
+operating systems review,500,5,0.822,4,1.0
+ai & society,500,6,0.822,6,1.2
+asia-pacific web conference,500,0,0.822,0,0.0
+international symposium on circuits and systems,500,5,0.821,4,1.0
+biosystems,500,16,0.821,15,3.2
+advanced information networking and applications,500,5,0.821,5,1.0
+international conference on web information systems and...,500,0,0.821,0,0.0
+electronic journal of combinatorics,500,6,0.821,6,1.2
+european journal of combinatorics,500,2,0.821,2,0.4
+electronic notes in theoretical computer science,500,7,0.821,7,1.4
+international conference on ultra modern telecommunications,500,7,0.821,7,1.4
+intelligence and security informatics,500,11,0.821,10,2.2
+international conference on distributed computing systems,500,3,0.821,3,0.6
+international symposium on multimedia,500,2,0.82,2,0.4
+"information sciences, signal processing and their...",500,7,0.82,7,1.4
+computer software and applications conference,500,5,0.82,5,1.0
+international journal of computer mathematics,500,0,0.82,0,0.0
+foundations of software technology and theoretical...,499,6,0.82,6,1.2
+international conference on parallel and distributed systems,500,13,0.819,13,2.6
+symposium on applications and the internet,500,5,0.819,5,1.0
+computational and mathematical methods in medicine,500,16,0.818,16,3.2
+international symposium on parallel and distributed...,500,15,0.818,15,3.0
+international conference on control and automation,500,3,0.818,3,0.6
+measurement and modeling of computer systems,500,11,0.817,11,2.2
+archive for mathematical logic,500,8,0.817,7,1.6
+sensors,500,1,0.817,1,0.2
+european journal of operational research,499,7,0.817,7,1.4
+knowledge based systems,499,9,0.817,8,1.8
+international conference on artificial intelligence and...,500,1,0.817,1,0.2
+ieee transactions on software engineering,500,4,0.817,4,0.8
+journal of the operational research society,500,4,0.817,3,0.8
+computer-based medical systems,500,6,0.816,6,1.2
+mathematical methods of operations research,500,4,0.816,4,0.8
+annual computer security applications conference,500,6,0.816,6,1.2
+international conference on acoustics speech and signal...,500,3,0.815,3,0.6
+pacific asia conference on information systems,500,1,0.815,1,0.2
+international conference on human computer interaction,499,5,0.815,5,1.0
+ieee transactions on automation science and engineering,500,6,0.815,6,1.2
+international conference on multimedia and expo,500,2,0.815,2,0.4
+operations research,500,12,0.815,12,2.4
+a quarterly journal of operations research,499,5,0.815,5,1.0
+applied mathematics and computation,500,4,0.815,4,0.8
+computers in biology and medicine,500,6,0.815,6,1.2
+embedded and ubiquitous computing,500,4,0.814,4,0.8
+artificial intelligence,497,9,0.814,9,1.8
+journal of systems and software,500,2,0.814,2,0.4
+international symposium on visual computing,500,6,0.814,6,1.2
+international symposium on microarchitecture,500,6,0.814,6,1.2
+international workshop on security,500,4,0.814,4,0.8
+web intelligence,500,2,0.814,2,0.4
+international conference on intelligent robotics and...,500,0,0.813,0,0.0
+applied intelligence,500,6,0.813,6,1.2
+international journal of pattern recognition and...,500,13,0.813,13,2.6
+dependable systems and networks,500,2,0.813,2,0.4
+journal of information science,500,6,0.813,6,1.2
+ieee design & test of computers,499,4,0.813,4,0.8
+iberoamerican congress on pattern recognition,500,4,0.812,4,0.8
+medical & biological engineering & computing,500,6,0.812,6,1.2
+ieee transactions on biomedical engineering,500,6,0.812,6,1.2
+high performance computing and communications,500,2,0.812,2,0.4
+design automation conference,500,5,0.812,5,1.0
+ksii transactions on internet and information systems,500,6,0.812,5,1.2
+graphical models \/graphical models and image processing...,498,8,0.812,8,1.6
+ieice transactions on electronics,500,3,0.812,3,0.6
+international journal of human-computer studies \/...,500,10,0.812,9,2.0
+entropy,500,0,0.812,0,0.0
+management science,500,4,0.812,4,0.8
+bioinformatics and biomedicine,500,3,0.811,3,0.6
+granular computing,500,3,0.811,3,0.6
+asia pacific conference on circuits and systems,500,3,0.811,3,0.6
+european conference on information systems,500,2,0.811,1,0.4
+the visual computer,500,14,0.811,14,2.8
+symposium on theoretical aspects of computer science,500,10,0.811,10,2.0
+conference on information sciences and systems,500,3,0.81,3,0.6
+international conference on computer vision theory and...,500,2,0.81,2,0.4
+international conference on pattern recognition,500,5,0.81,5,1.0
+mathematics of operations research,500,3,0.81,3,0.6
+european conference on parallel processing,499,6,0.809,5,1.2
+neurocomputing,500,9,0.809,9,1.8
+ieee signal processing letters,500,15,0.809,15,3.0
+journal of combinatorial theory,499,3,0.809,3,0.6
+international conference on parallel processing,500,3,0.809,3,0.6
+international conference on networking,500,4,0.809,4,0.8
+canadian conference on computational geometry,500,2,0.808,2,0.4
+electronic notes in discrete mathematics,500,1,0.808,1,0.2
+ieee symposium on security and privacy,500,3,0.808,3,0.6
+the internet of things,500,4,0.808,4,0.8
+expert systems with applications,500,3,0.808,3,0.6
+ieice transactions on communications,500,1,0.808,1,0.2
+business information systems,500,1,0.808,1,0.2
+journal of electronic imaging,500,2,0.808,2,0.4
+meeting of the association for computational linguistics,500,8,0.807,8,1.6
+mathematics of computation,500,9,0.807,9,1.8
+multimedia signal processing,500,1,0.807,1,0.2
+computational biology and chemistry,500,4,0.807,4,0.8
+computer physics communications,500,4,0.807,4,0.8
+international conference on machine learning and...,500,3,0.807,3,0.6
+computers & mathematics with applications,500,3,0.807,3,0.6
+systems and computers in japan,500,4,0.807,4,0.8
+science of computer programming,500,12,0.807,12,2.4
+pattern recognition letters,500,11,0.807,11,2.2
+software - practice and experience,500,12,0.807,11,2.4
+"ieee transactions on systems, man, and cybernetics",500,9,0.806,9,1.8
+international conference on pervasive computing,500,7,0.806,7,1.4
+information systems,499,7,0.806,7,1.4
+ieee transactions on knowledge and data engineering,500,9,0.806,9,1.8
+computer graphics forum,500,3,0.806,3,0.6
+computer methods and programs in biomedicine,500,3,0.806,3,0.6
+"designs, codes and cryptography",499,1,0.806,1,0.2
+signal processing systems,500,1,0.806,1,0.2
+eurasip journal on advances in signal processing,500,0,0.806,0,0.0
+first monday,500,8,0.805,8,1.6
+journal of economic theory,500,5,0.805,5,1.0
+social choice and welfare,500,3,0.805,3,0.6
+mathematical logic quarterly,499,9,0.805,8,1.8
+international world wide web conferences,500,0,0.805,0,0.0
+european symposium on algorithms,499,6,0.805,6,1.2
+neural information processing systems,500,5,0.805,5,1.0
+web age information management,500,7,0.805,7,1.4
+discrete and computational geometry,500,7,0.804,6,1.4
+multimedia tools and applications,500,2,0.804,2,0.4
+soft computing,500,11,0.804,11,2.2
+data and knowledge engineering,499,9,0.804,9,1.8
+ieee transactions on information theory,500,3,0.804,3,0.6
+annals of operations research,500,7,0.804,7,1.4
+great lakes symposium on vlsi,500,5,0.804,5,1.0
+complexity,498,0,0.804,0,0.0
+advances in multimedia,500,8,0.804,8,1.6
+international journal of approximate reasoning,500,7,0.803,7,1.4
+"parallel, distributed and network-based processing",500,8,0.803,8,1.6
+service oriented software engineering,500,2,0.803,2,0.4
+behaviour & information technology,500,14,0.803,14,2.8
+ieee transactions on consumer electronics,500,5,0.803,5,1.0
+ieee transactions on pattern analysis and machine...,500,15,0.803,15,3.0
+simulation modelling practice and theory,500,0,0.803,0,0.0
+foundations of computer science,500,5,0.803,5,1.0
+conference on information and knowledge management,500,3,0.802,3,0.6
+acm computing surveys,489,10,0.802,10,2.0
+emerging technologies and factory automation,500,3,0.802,3,0.6
+asia and south pacific design automation conference,500,6,0.802,6,1.2
+annals of pure and applied logic,499,9,0.802,9,1.8
+knowledge discovery and data mining,500,7,0.802,7,1.4
+advances in engineering software,500,11,0.801,11,2.2
+conference on computer supported cooperative work,500,5,0.801,5,1.0
+acm multimedia,500,4,0.801,4,0.8
+computer analysis of images and patterns,500,5,0.801,5,1.0
+"journal of circuits, systems, and computers",500,4,0.801,4,0.8
+international conference on vlsi design,500,6,0.801,6,1.2
+international conference on data mining,500,5,0.801,5,1.0
+journal of philosophical logic,500,0,0.801,0,0.0
+international conference on machine learning,499,2,0.801,2,0.4
+future generation computer systems,500,6,0.801,6,1.2
+ieee international conference on high performance...,500,6,0.801,6,1.2
+software engineering and knowledge engineering,500,0,0.801,0,0.0
+international conference on computer design,500,9,0.801,9,1.8
+color imaging conference,499,0,0.8,0,0.0
+ieee transactions on industrial informatics,500,4,0.8,3,0.8
+international symposium on computers and communications,500,9,0.8,9,1.8
+computing and combinatorics conference,500,2,0.8,2,0.4
+cluster computing,500,8,0.8,8,1.6
+ieee communications letters,500,2,0.8,2,0.4
+international joint conference on neural network,500,2,0.8,2,0.4
+computers & security,497,2,0.8,2,0.4
+ibm systems journal,499,5,0.8,5,1.0
+north american chapter of the association for...,500,4,0.8,4,0.8
+ieee transactions on instrumentation and measurement,500,3,0.8,3,0.6
+microprocessors and microsystems,499,6,0.799,6,1.2
+web information systems engineering,500,2,0.799,2,0.4
+international conference on image analysis and processing,500,7,0.799,7,1.4
+computers & geosciences,500,7,0.799,7,1.4
+international conference on data engineering,500,9,0.799,9,1.8
+conference on multimedia modeling,500,3,0.799,3,0.6
+uncertainty in artificial intelligence,500,1,0.799,1,0.2
+electronic commerce,500,9,0.799,9,1.8
+ieee transactions on information forensics and security,500,10,0.799,10,2.0
+ieee transactions on visualization and computer graphics,500,5,0.799,5,1.0
+journal of management information systems,500,6,0.799,6,1.2
+communications of the ais,500,0,0.799,0,0.0
+symposium on cloud computing,500,2,0.799,2,0.4
+"design, automation, and test in europe",500,8,0.799,8,1.6
+international conference on robotics and automation,500,2,0.799,2,0.4
+robotics and biomimetics,500,1,0.799,1,0.2
+information processing and management,500,1,0.799,1,0.2
+database systems for advanced applications,500,1,0.799,1,0.2
+international conference on logic programming,500,0,0.798,0,0.0
+the journal of supercomputing,500,11,0.798,11,2.2
+siam journal on computing,500,3,0.798,3,0.6
+international conference on bioinformatics,500,7,0.798,7,1.4
+acm conference on hypertext,499,0,0.798,0,0.0
+journal of parallel and distributed computing,500,7,0.798,7,1.4
+international parallel and distributed processing symposium,498,6,0.798,6,1.2
+journal of the association for information science and...,500,1,0.797,1,0.2
+european conference on principles of data mining and...,499,13,0.797,12,2.6
+symposium on the theory of computing,499,8,0.797,8,1.6
+ieee transactions on parallel and distributed systems,500,3,0.797,3,0.6
+international conference on computational linguistics,499,4,0.797,4,0.8
+journal of mathematical imaging and vision,500,5,0.797,5,1.0
+journal of systems architecture,500,5,0.797,5,1.0
+international symposium on neural networks,500,3,0.796,3,0.6
+formal methods,499,2,0.796,2,0.4
+signal processing,500,12,0.796,12,2.4
+journal of symbolic computation,500,9,0.796,8,1.8
+computer supported cooperative work in design,500,2,0.796,2,0.4
+workshops on enabling technologies: infrastracture for...,500,11,0.796,11,2.2
+international conference on communications,500,8,0.796,8,1.6
+ieee transactions on computer-aided design of integrated...,500,2,0.795,2,0.4
+plos computational biology,500,8,0.795,7,1.6
+international conference on swarm intelligence,500,3,0.795,3,0.6
+european transactions on telecommunications,500,13,0.795,13,2.6
+telecommunication systems,500,8,0.795,8,1.6
+microelectronics journal,500,4,0.795,4,0.8
+combinatorica,500,5,0.795,5,1.0
+machine learning,499,6,0.795,6,1.2
+principles of distributed computing,499,4,0.795,4,0.8
+user interface software and technology,498,4,0.795,4,0.8
+digital signal processing,500,10,0.794,9,2.0
+international conference on social computing,500,0,0.794,0,0.0
+international conference on computer aided design,500,9,0.794,9,1.8
+pattern recognition,500,10,0.794,10,2.0
+engineering applications of artificial intelligence,500,6,0.794,6,1.2
+siam journal on discrete mathematics,500,0,0.793,0,0.0
+computers & chemical engineering,500,15,0.793,15,3.0
+journal of medical systems,500,2,0.793,2,0.4
+international conference on software engineering,500,2,0.793,2,0.4
+neural computing and applications,500,5,0.792,5,1.0
+"conference on object-oriented programming systems,...",500,5,0.792,5,1.0
+knowledge and information systems,500,5,0.792,5,1.0
+sigplan notices,495,2,0.792,2,0.4
+intelligent user interfaces,500,1,0.792,1,0.2
+logic in computer science,500,5,0.792,5,1.0
+acm symposium on parallel algorithms and architectures,500,8,0.792,8,1.6
+parallel computing,500,1,0.792,1,0.2
+the international journal of robotics research,500,6,0.791,6,1.2
+international conference on computer communications and...,500,2,0.791,2,0.4
+intelligent data analysis,500,4,0.791,4,0.8
+siam journal on applied mathematics,500,8,0.791,8,1.6
+international conference on image processing,500,5,0.791,5,1.0
+computers in human behavior,500,7,0.791,7,1.4
+information & management,500,2,0.791,2,0.4
+pervasive computing and communications,500,11,0.79,11,2.2
+international journal of geographical information science,500,1,0.79,1,0.2
+international journal of intelligent systems,500,2,0.79,2,0.4
+ieee software,499,3,0.79,2,0.6
+journal of the american society for information science,499,8,0.79,8,1.6
+ieee journal on selected areas in communications,500,13,0.79,13,2.6
+computers in industry,500,6,0.79,6,1.2
+journal of machine vision and applications,500,11,0.789,11,2.2
+foundations of software engineering,499,7,0.789,7,1.4
+adaptive agents and multi agents systems,500,0,0.789,0,0.0
+computers & industrial engineering,500,7,0.789,7,1.4
+neural computation,500,3,0.789,3,0.6
+international conference on image analysis and recognition,500,2,0.789,2,0.4
+computer-aided design,500,7,0.789,7,1.4
+international conference on management of data,498,6,0.789,6,1.2
+journal of network and computer applications,500,11,0.789,9,2.2
+acm special interest group on data communication,500,10,0.788,10,2.0
+computer and communications security,499,7,0.788,7,1.4
+digital systems design,500,10,0.788,10,2.0
+image and vision computing,499,11,0.788,11,2.2
+symposium on computational geometry,496,8,0.788,8,1.6
+ieee transactions on multimedia,500,11,0.788,11,2.2
+local computer networks,500,5,0.788,5,1.0
+ieee transactions on aerospace and electronic systems,500,4,0.788,3,0.8
+computer vision and pattern recognition,500,5,0.787,5,1.0
+discrete mathematics,500,1,0.787,1,0.2
+conference on advanced information systems engineering,497,7,0.787,7,1.4
+global communications conference,500,10,0.787,10,2.0
+international conference on information networking,500,13,0.787,13,2.6
+acm transactions on mathematical software,498,9,0.787,9,1.8
+computational learning theory,499,8,0.787,8,1.6
+international conference on computer communications,500,11,0.786,11,2.2
+very large data bases,500,5,0.786,5,1.0
+ieee transactions on circuits and systems ii-express briefs,500,1,0.786,1,0.2
+games and economic behavior,500,2,0.786,2,0.4
+international conference on computer vision,500,5,0.786,5,1.0
+discrete applied mathematics,500,1,0.786,1,0.2
+ieee/acm transactions on computational biology and...,500,1,0.786,0,0.2
+robotica,500,3,0.786,3,0.6
+ieee transactions on signal processing,500,8,0.786,7,1.6
+intelligent robots and systems,500,0,0.785,0,0.0
+conference on computers and accessibility,500,4,0.785,4,0.8
+nano/micro engineered and molecular systems,500,0,0.785,0,0.0
+international conference on conceptual modeling,500,11,0.785,11,2.2
+advanced robotics,500,0,0.785,0,0.0
+asia-pacific software engineering conference,500,3,0.785,3,0.6
+"signal, image and video processing",500,7,0.785,7,1.4
+journal of computational biology,500,10,0.784,9,2.0
+algorithmica,499,8,0.784,8,1.6
+computer communications,500,10,0.784,10,2.0
+congress on evolutionary computation,500,6,0.784,6,1.2
+biological cybernetics,500,6,0.784,6,1.2
+performance evaluation,500,5,0.784,5,1.0
+international conference on networks,500,8,0.784,8,1.6
+journal of chemical information and computer sciences,499,3,0.784,3,0.6
+ieee transactions on robotics,500,5,0.784,5,1.0
+journal of computational and applied mathematics,500,5,0.783,5,1.0
+journal of communications and networks,500,10,0.783,10,2.0
+british machine vision conference,500,5,0.783,5,1.0
+empirical methods in natural language processing,500,10,0.783,10,2.0
+international journal of bifurcation and chaos,500,6,0.783,6,1.2
+neural networks,500,0,0.782,0,0.0
+automated software engineering,498,3,0.782,3,0.6
+conference on decision and control,500,5,0.782,5,1.0
+journal of intelligent manufacturing,500,14,0.782,14,2.8
+international geoscience and remote sensing symposium,500,10,0.782,10,2.0
+"personal, indoor and mobile radio communications",500,12,0.781,12,2.4
+workshop on applications of computer vision,500,10,0.781,9,2.0
+ieee transactions on image processing,500,3,0.781,3,0.6
+european conference on computer vision,500,11,0.781,11,2.2
+american control conference,500,3,0.781,3,0.6
+ieee transactions on circuits and systems i-regular papers,500,5,0.781,5,1.0
+ieee transactions on very large scale integration systems,500,9,0.781,9,1.8
+international symposium on quality electronic design,500,6,0.781,6,1.2
+machine vision applications,500,13,0.781,13,2.6
+"ieee transactions on acoustics, speech, and signal...",500,5,0.78,4,1.0
+medical informatics europe,500,6,0.78,6,1.2
+extending database technology,500,6,0.78,6,1.2
+"wireless and mobile computing, networking and communications",500,10,0.78,9,2.0
+advances in geographic information systems,499,7,0.78,7,1.4
+acm/ieee joint conference on digital libraries,500,1,0.78,1,0.2
+circuits systems and signal processing,500,7,0.779,7,1.4
+winter simulation conference,500,6,0.779,6,1.2
+journal of machine learning research,500,5,0.779,5,1.0
+human factors,500,6,0.779,6,1.2
+international conference on wireless communications and...,500,9,0.778,9,1.8
+journal of combinatorial optimization,500,9,0.778,9,1.8
+computer assisted radiology and surgery,500,13,0.777,13,2.6
+international conference on multimodal interfaces,500,5,0.777,5,1.0
+ieee transactions on geoscience and remote sensing,500,8,0.777,6,1.6
+information & software technology,500,4,0.777,4,0.8
+computer vision and image understanding,499,8,0.777,7,1.6
+simulation,500,2,0.777,2,0.4
+international symposium on biomedical imaging,500,10,0.776,10,2.0
+international symposium on symbolic and algebraic...,499,12,0.776,12,2.4
+acm sigsoft software engineering notes,498,1,0.776,1,0.2
+journal of biomedical informatics,500,8,0.776,7,1.6
+ieee transactions on neural networks,500,4,0.776,4,0.8
+parallel problem solving from nature,500,4,0.776,4,0.8
+asian conference on computer vision,500,8,0.775,8,1.6
+world of wireless mobile and multimedia networks,500,12,0.775,12,2.4
+symposium on principles of programming languages,500,8,0.775,8,1.6
+computer aided verification,499,4,0.775,4,0.8
+genetic and evolutionary computation conference,499,14,0.775,14,2.8
+journal of digital imaging,500,2,0.775,2,0.4
+international symposium on algorithms and computation,500,5,0.775,5,1.0
+studia logica,500,5,0.775,5,1.0
+wireless personal communications,500,16,0.774,16,3.2
+mobile data management,500,6,0.774,6,1.2
+robotics and autonomous systems,500,4,0.774,4,0.8
+european conference on information retrieval,499,4,0.774,4,0.8
+medical image computing and computer assisted intervention,500,3,0.774,3,0.6
+language resources and evaluation,500,3,0.774,3,0.6
+international symposium on wireless communication systems,500,5,0.774,5,1.0
+communications in statistics - simulation and computation,500,12,0.773,11,2.4
+vehicular technology conference,500,7,0.773,7,1.4
+ieee transactions on vehicular technology,500,4,0.772,4,0.8
+ieee\/acm transactions on networking,500,7,0.772,6,1.4
+international conference on supercomputing,500,6,0.772,6,1.2
+journal of optimization theory and applications,500,7,0.772,7,1.4
+microelectronics reliability,500,14,0.772,14,2.8
+supercomputing conference,500,6,0.772,6,1.2
+symposium on discrete algorithms,500,11,0.771,11,2.2
+international symposium on information theory,500,2,0.771,2,0.4
+numerical algorithms,500,10,0.77,10,2.0
+artificial intelligence in medicine,500,7,0.77,7,1.4
+computer networks,500,13,0.77,13,2.6
+programming language design and implementation,500,11,0.77,11,2.2
+international conference on cloud computing,500,0,0.77,0,0.0
+cluster computing and the grid,499,8,0.77,8,1.6
+international conference on cluster computing,500,16,0.77,16,3.2
+adaptive agents and multi-agents systems,500,1,0.77,1,0.2
+wireless communications and networking conference,500,8,0.769,8,1.6
+journal of intelligent and robotic systems,500,8,0.769,8,1.6
+journal of visual communication and image representation,500,12,0.769,12,2.4
+international journal of computer vision,500,6,0.768,6,1.2
+mathematical programming,500,16,0.768,16,3.2
+integrated network management,500,5,0.768,5,1.0
+international acm sigir conference on research and...,499,5,0.768,4,1.0
+international cryptology conference,496,7,0.768,7,1.4
+grid and cooperative computing,500,0,0.767,0,0.0
+ieee communications magazine,500,14,0.767,11,2.8
+international symposium on software reliability engineering,500,4,0.767,4,0.8
+international journal of systems science,500,2,0.766,2,0.4
+computational statistics & data analysis,500,7,0.765,7,1.4
+ieee transactions on communications,500,7,0.765,7,1.4
+"cyberpsychology, behavior, and social networking",500,6,0.765,6,1.2
+defect and fault tolerance in vlsi and nanotechnology...,500,2,0.765,2,0.4
+international symposium on computer architecture,500,6,0.764,6,1.2
+ieee transactions on automatic control,500,14,0.764,14,2.8
+siam journal on scientific computing,500,8,0.764,8,1.6
+international journal of computer integrated manufacturing,500,7,0.764,7,1.4
+international conference on functional programming,498,7,0.764,7,1.4
+eurasip journal on wireless communications and networking,500,17,0.763,17,3.4
+computers & operations research,500,6,0.763,6,1.2
+bmc bioinformatics,500,6,0.763,6,1.2
+journal of approximation theory,499,9,0.762,8,1.8
+automatica,500,9,0.762,9,1.8
+ieee geoscience and remote sensing letters,500,5,0.762,5,1.0
+ieee transactions on intelligent transportation systems,500,1,0.762,1,0.2
+network operations and management symposium,500,4,0.761,4,0.8
+visual communications and image processing,500,3,0.761,3,0.6
+reliability engineering & system safety,500,5,0.761,5,1.0
+ieee transactions on medical imaging,500,8,0.759,8,1.6
+statistics and computing,500,8,0.759,7,1.6
+concurrency and computation: practice and experience,500,3,0.759,3,0.6
+mobile networks and applications,500,9,0.758,9,1.8
+journal of documentation,499,2,0.758,2,0.4
+bmc medical informatics and decision making,500,3,0.757,3,0.6
+ieee virtual reality conference,500,7,0.756,7,1.4
+ieee visualization,500,6,0.756,6,1.2
+journal of global optimization,500,12,0.755,12,2.4
+advanced video and signal based surveillance,500,8,0.755,8,1.6
+siam journal on control and optimization,500,6,0.755,6,1.2
+siam journal on mathematical analysis,500,14,0.755,13,2.8
+international conference on software maintenance,500,3,0.755,3,0.6
+proceedings of spie,500,6,0.754,6,1.2
+environmental modelling and software,500,3,0.754,3,0.6
+"ieee transactions on audio, speech, and language processing",500,1,0.754,1,0.2
+systems & control letters,500,14,0.753,14,2.8
+ieee transactions on reliability,500,5,0.752,5,1.0
+transportation science,500,9,0.752,9,1.8
+ieee transactions on mobile computing,500,4,0.752,4,0.8
+custom integrated circuits conference,500,9,0.751,9,1.8
+ieee wireless communications,500,13,0.75,12,2.6
+grid computing,500,5,0.75,5,1.0
+networks,500,18,0.748,18,3.6
+signal processing-image communication,500,7,0.747,7,1.4
+data compression conference,500,10,0.747,10,2.0
+advances in social networks analysis and mining,500,1,0.747,1,0.2
+bmc systems biology,500,4,0.747,4,0.8
+ieee transactions on broadcasting,500,14,0.746,14,2.8
+industrial management and data systems,500,6,0.746,6,1.2
+mobile adhoc and sensor systems,500,5,0.745,5,1.0
+international test conference,500,3,0.744,3,0.6
+ieee transactions on industrial electronics,500,3,0.744,3,0.6
+numerische mathematik,500,6,0.744,6,1.2
+journal of cognitive neuroscience,500,6,0.744,4,1.2
+journal of multivariate analysis,500,18,0.744,18,3.6
+journal of computational chemistry,500,7,0.743,7,1.4
+enterprise distributed object computing,500,9,0.742,9,1.8
+medical image analysis,500,7,0.742,7,1.4
+remote sensing,500,5,0.74,5,1.0
+interactions,488,8,0.74,7,1.6
+international journal of control,500,9,0.74,9,1.8
+ieee transactions on wireless communications,500,7,0.739,7,1.4
+ieee transactions on circuits and systems for video...,500,6,0.739,6,1.2
+conference of the international speech communication...,500,1,0.739,1,0.2
+intelligent tutoring systems,500,17,0.738,17,3.4
+principles and practice of constraint programming,500,11,0.738,11,2.2
+international journal of communication systems,500,5,0.738,5,1.0
+wireless networks,500,12,0.738,12,2.4
+computational optimization and applications,500,8,0.738,8,1.6
+siam journal on optimization,500,12,0.738,12,2.4
+british journal of educational technology,500,8,0.737,8,1.6
+international conference on document analysis and...,500,5,0.736,5,1.0
+ad hoc networks,500,16,0.735,16,3.2
+siam journal on matrix analysis and applications,500,9,0.734,9,1.8
+neuroimage,500,4,0.734,4,0.8
+iet communications,500,13,0.733,13,2.6
+international solid-state circuits conference,500,11,0.733,11,2.2
+journal of the american medical informatics association,500,8,0.731,8,1.6
+new interfaces for musical expression,500,3,0.729,3,0.6
+international journal of distributed sensor networks,500,3,0.729,3,0.6
+international journal of medical informatics,500,6,0.729,6,1.2
+ieee international conference on cloud computing...,500,0,0.727,0,0.0
+international semantic web conference,500,13,0.727,13,2.6
+journal of computational physics,500,9,0.726,9,1.8
+field-programmable logic and applications,500,18,0.726,18,3.6
+vlsi test symposium,500,7,0.726,7,1.4
+international conference on advanced learning technologies,500,8,0.726,8,1.6
+artificial intelligence in education,500,15,0.725,15,3.0
+journal of computer-aided molecular design,500,10,0.725,9,2.0
+ieee transactions on control systems and technology,500,7,0.724,7,1.4
+quality and reliability engineering international,500,1,0.722,1,0.2
+international symposium on low power electronics and design,500,5,0.722,5,1.0
+computer aided geometric design,497,8,0.722,8,1.6
+security and communication networks,500,0,0.722,0,0.0
+scientometrics,500,11,0.721,11,2.2
+journal of scientific computing,500,13,0.72,13,2.6
+speech communication,500,2,0.72,2,0.4
+bioinformatics,500,12,0.718,12,2.4
+international conference on biometrics,500,7,0.717,7,1.4
+technical symposium on computer science education,498,13,0.716,13,2.6
+ieee transactions on smart grid,500,11,0.716,11,2.2
+robot soccer world cup,485,15,0.715,15,3.1
+journal of chemical information and modeling,499,12,0.714,12,2.4
+international journal of applied earth observation and...,500,17,0.714,16,3.4
+robot and human interactive communication,500,2,0.714,2,0.4
+siam journal on numerical analysis,500,8,0.712,8,1.6
+field programmable gate arrays,500,1,0.712,1,0.2
+computers in education,500,6,0.712,6,1.2
+computer supported collaborative learning,500,6,0.712,6,1.2
+journal of electronic testing,500,8,0.707,8,1.6
+international conference on web engineering,499,6,0.706,6,1.2
+graphs and combinatorics,500,19,0.7,19,3.8
+journal of intelligent and fuzzy systems,500,2,0.699,2,0.4
+ieee international conference on fuzzy systems,500,9,0.698,9,1.8
+asian test symposium,500,3,0.697,2,0.6
+international conference on service oriented computing,500,9,0.695,9,1.8
+educational technology & society,500,3,0.692,3,0.6
+queueing systems,500,8,0.691,8,1.6
+electronic government,500,4,0.69,4,0.8
+international symposium on mixed and augmented reality,499,11,0.69,11,2.2
+nucleic acids research,500,19,0.689,16,3.8
+international symposium/conference on music information...,500,3,0.687,3,0.6
+ieee-ras international conference on humanoid robots,500,9,0.684,9,1.8
+ieee transactions on education,499,30,0.681,30,6.0
+fuzzy sets and systems,500,3,0.681,2,0.6
+ieee journal of solid-state circuits,500,14,0.672,14,2.8
+random structures and algorithms,500,21,0.669,21,4.2
+business process management,500,10,0.669,10,2.0
+human-robot interaction,500,15,0.652,15,3.0
+international conference on web services,500,9,0.645,9,1.8
+ieee transactions on fuzzy systems,500,32,0.637,32,6.4
+text retrieval conference,500,14,0.63,14,2.8
+journal of graph theory,499,20,0.626,19,4.0
+quantum information processing,500,30,0.616,30,6.0
+journal of knowledge management,500,32,0.567,31,6.4

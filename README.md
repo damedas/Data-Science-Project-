@@ -1,5 +1,7 @@
 # DBLP Venue Analysis (COSC 3337, Group 24)
 
+The report is `Group_24_Report_DBLP_Venue_Analysis.pdf`. The notebooks below produce every figure and table in it.
+
 | Team member | UH ID | Tasks |
 |---|---|---|
 | William Mensah | 2098061 | Exploratory data analysis, clustering |
@@ -87,10 +89,4 @@ These are created by the notebooks:
 4. Lowercase venue names and collapse extra spaces. Remove arXiv venues.
 5. Keep the 15 selected venues (106,042 papers after text cleaning).
 6. Text = title + abstract (title only if there is no abstract), lowercased, punctuation and numbers removed.
-7. TF-IDF with `TfidfVectorizer(stop_words="english", max_features=5000)`, fit on training data only.
-
-5. Keep the 15 selected venues (106,042 papers after text cleaning).
-6. Text = title + abstract (title only if there is no abstract), lowercased, punctuation and numbers removed.
-7. TF-IDF with `TfidfVectorizer(stop_words="english", max_features=5000)`, fit on training data only.
-lowercased, punctuation and numbers removed.
 7. TF-IDF with `TfidfVectorizer(stop_words="english", max_features=5000)`, fit on training data only.
